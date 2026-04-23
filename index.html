@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olipro | Installation & Maintenance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://www.olipro.fr/images/img_fond.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white py-4 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <img src="https://www.olipro.fr/images/logo_olipro.png" alt="Olipro Logo" class="h-16">
+            <div class="hidden md:block text-right">
+                <p class="text-sm text-gray-500 font-medium italic">Expertise en Installation</p>
+                <p class="text-blue-700 font-bold">Paris & Île-de-France</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-bg text-white py-32 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Solutions Professionnelles de Maintenance</h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-200">Plomberie, Chauffage et Installations Industrielles au service des entreprises et des particuliers.</p>
+            <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105 inline-block shadow-lg">
+                Demander un devis
+            </a>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">Nos Réalisations</h2>
+                <div class="h-1 w-20 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="overflow-hidden rounded-xl shadow-lg group">
+                    <img src="https://www.olipro.fr/images/camion_olipro.jpg" alt="Véhicule Olipro" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="p-6 bg-white">
+                        <h3 class="font-bold text-xl mb-2">Réactivité</h3>
+                        <p class="text-gray-600 text-sm">Une flotte de véhicules équipée pour intervenir rapidement sur toute l'Île-de-France.</p>
+                    </div>
+                </div>
+
+                <div class="overflow-hidden rounded-xl shadow-lg group">
+                    <img src="https://www.olipro.fr/images/intervention.jpg" alt="Intervention technique" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="p-6 bg-white">
+                        <h3 class="font-bold text-xl mb-2">Savoir-faire</h3>
+                        <p class="text-gray-600 text-sm">Des techniciens qualifiés pour des interventions techniques complexes.</p>
+                    </div>
+                </div>
+
+                <div class="overflow-hidden rounded-xl shadow-lg group">
+                    <img src="https://www.olipro.fr/images/installations.jpg" alt="Installations" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="p-6 bg-white">
+                        <h3 class="font-bold text-xl mb-2">Conformité</h3>
+                        <p class="text-gray-600 text-sm">Respect strict des normes en vigueur pour toutes nos installations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+                <div class="bg-blue-700 text-white p-12 md:w-1/3">
+                    <h3 class="text-2xl font-bold mb-6">Contact</h3>
+                    <div class="space-y-4">
+                        <p class="flex items-center"><i class="fas fa-phone mr-3"></i> 01 00 00 00 00</p>
+                        <p class="flex items-center"><i class="fas fa-envelope mr-3"></i> contact@olipro.fr</p>
+                        <p class="flex items-center"><i class="fas fa-map-marker-alt mr-3"></i> Paris, France</p>
+                    </div>
+                </div>
+                <div class="p-12 md:w-2/3">
+                    <form action="#" class="space-y-4">
+                        <input type="text" placeholder="Votre Nom" class="w-full p-4 bg-gray-100 border-none rounded-lg focus:ring-2 focus:ring-blue-600">
+                        <input type="email" placeholder="Votre Email" class="w-full p-4 bg-gray-100 border-none rounded-lg focus:ring-2 focus:ring-blue-600">
+                        <textarea placeholder="Votre message..." rows="4" class="w-full p-4 bg-gray-100 border-none rounded-lg focus:ring-2 focus:ring-blue-600"></textarea>
+                        <button class="w-full bg-blue-700 text-white font-bold py-4 rounded-lg hover:bg-blue-800 shadow-md">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-500 text-sm">
+        <p>&copy; 2026 Olipro. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
+
